@@ -1,0 +1,19 @@
+flowchart LR
+    A[Select Entity] --> B[Identify Component / Data Flow]
+    B --> C[Classify Threat under STRIDE]
+    C --> D[Define Asset and Impact]
+    D --> E[Score DREAD Components 1-10]
+    E --> F["Calculate DREAD Score = avg(D,R,E,A,D)"]
+    F --> G{Classify Risk Level}
+    G -->|1.0-3.0| L[Low]
+    G -->|3.1-5.0| M[Medium]
+    G -->|5.1-7.0| H[High]
+    G -->|7.1-10.0| C2[Critical]
+    L --> I[Assign Confidence Rating]
+    M --> I
+    H --> I
+    C2 --> I
+    I --> J[Map to RBI / OWASP / NIST]
+    J --> K[Record in Risk Register]
+
+    style G fill:#10151B,stroke:#3FD0C9,color:#DCE3E9

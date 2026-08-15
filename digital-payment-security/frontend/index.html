@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Digital Payment Ecosystem Security Assessment</title>
+<link rel="stylesheet" href="/static/styles.css" />
+<script src="/static/vendor/chart.umd.js"></script>
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">◆</div>
+      <div class="brand-text">
+        <div class="brand-title">Payment Ecosystem</div>
+        <div class="brand-subtitle">Security Assessment</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="nav-item active" data-view="dashboard">Dashboard</button>
+      <button class="nav-item" data-view="entities">Entity Explorer</button>
+      <button class="nav-item" data-view="risks">Risk Register</button>
+      <button class="nav-item" data-view="threatmodel">Threat Model</button>
+      <button class="nav-item" data-view="frameworks">Framework Mapping</button>
+      <button class="nav-item" data-view="compare">Comparison</button>
+      <button class="nav-item" data-view="systemic">Systemic Risk</button>
+      <button class="nav-item" data-view="sources">Sources</button>
+      <button class="nav-item" data-view="about">Methodology</button>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="badge badge-outline">STRIDE · DREAD</span>
+      <span class="sidebar-note">Defensive research platform<br/>Public sources only</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-title" id="view-title">Dashboard</div>
+      <div class="topbar-actions">
+        <button id="export-csv-btn" class="btn btn-ghost">Export Risk Register (CSV)</button>
+      </div>
+    </header>
+
+    <div class="content" id="content">
+      <!-- Views injected by app.js -->
+    </div>
+  </main>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

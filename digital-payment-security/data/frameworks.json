@@ -1,0 +1,31 @@
+{
+  "rbi": [
+    {"code": "RBI-PA-PG", "title": "Guidelines on Regulation of Payment Aggregators and Payment Gateways", "applicability": "Direct", "applies_to": ["razorpay", "cashfree", "payu", "billdesk", "ccavenue", "paytm"], "topic": "Payment aggregator/gateway obligations, merchant onboarding, data storage"},
+    {"code": "RBI-PPI", "title": "Master Directions on Prepaid Payment Instruments", "applicability": "Direct", "applies_to": ["paytm", "amazon-pay", "mobikwik"], "topic": "Wallet/PPI issuance and security"},
+    {"code": "RBI-CSF-BANKS", "title": "Cyber Security Framework in Banks", "applicability": "Direct", "applies_to": ["psp-bank-generic"], "topic": "Bank-side cyber resilience, incident reporting, SOC requirements"},
+    {"code": "RBI-CYBER-RESILIENCE-PSO", "title": "Cyber Resilience and Payment Security Requirements for Payment System Operators", "applicability": "Direct", "applies_to": ["upi", "imps", "neft", "rtgs", "bbps", "netc-fastag"], "topic": "Resilience requirements for payment system operators (e.g. NPCI-operated rails)"},
+    {"code": "RBI-AUTH", "title": "RBI guidance on Additional Factor of Authentication (AFA)", "applicability": "Direct", "applies_to": ["upi", "imps", "psp-bank-generic"], "topic": "Multi-factor authentication requirements for electronic payments"},
+    {"code": "RBI-OUTSOURCING", "title": "Master Direction on Outsourcing of IT Services", "applicability": "Direct", "applies_to": ["psp-bank-generic", "razorpay", "cashfree", "payu"], "topic": "Third-party/vendor risk management"},
+    {"code": "RBI-REFERENCE", "title": "RBI principles referenced for ecosystem-wide context", "applicability": "Reference/Relevance", "applies_to": ["phonepe", "gpay", "bhim", "pop-upi", "cred", "juspay", "merchant-layer-generic", "user-device-layer-generic"], "topic": "TPAPs and technology providers are not always directly licensed by RBI but operate within an ecosystem shaped by RBI/NPCI rules applicable to their partner banks/PSPs"}
+  ],
+  "owasp_api_top10_2023": [
+    {"code": "API1:2023", "title": "Broken Object Level Authorization"},
+    {"code": "API2:2023", "title": "Broken Authentication"},
+    {"code": "API3:2023", "title": "Broken Object Property Level Authorization"},
+    {"code": "API4:2023", "title": "Unrestricted Resource Consumption"},
+    {"code": "API5:2023", "title": "Broken Function Level Authorization"},
+    {"code": "API6:2023", "title": "Unrestricted Access to Sensitive Business Flows"},
+    {"code": "API7:2023", "title": "Server Side Request Forgery"},
+    {"code": "API8:2023", "title": "Security Misconfiguration"},
+    {"code": "API9:2023", "title": "Improper Inventory Management"},
+    {"code": "API10:2023", "title": "Unsafe Consumption of APIs"}
+  ],
+  "nist_csf": [
+    {"code": "GOVERN", "title": "Govern"},
+    {"code": "IDENTIFY", "title": "Identify"},
+    {"code": "PROTECT", "title": "Protect"},
+    {"code": "DETECT", "title": "Detect"},
+    {"code": "RESPOND", "title": "Respond"},
+    {"code": "RECOVER", "title": "Recover"}
+  ]
+}

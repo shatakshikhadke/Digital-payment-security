@@ -1,0 +1,36 @@
+flowchart TD
+    subgraph TB1["Trust Boundary: User Device"]
+        U[User] --> D[Mobile / Web Device]
+        D --> CRED[Credentials / Session / UPI PIN]
+    end
+
+    subgraph TB2["Trust Boundary: Payment Application"]
+        D --> APP[Payment Application e.g. Paytm / PhonePe / GPay / BHIM]
+    end
+
+    subgraph TB3["Trust Boundary: API / Gateway"]
+        APP -->|UPI collect/pay APIs| PSP1[UPI PSP Integration]
+        MERCH[Merchant Checkout] -->|Payment API| GW[Payment Gateway e.g. Razorpay / Cashfree / PayU]
+        GW -->|Webhook| MERCH
+    end
+
+    subgraph TB4["Trust Boundary: PSP / Bank"]
+        PSP1 --> BANK[Sponsor Bank / PSP]
+        GW --> BANK
+    end
+
+    subgraph TB5["Trust Boundary: Payment Infrastructure"]
+        BANK --> RAIL[UPI / IMPS / NEFT / RTGS Switch - NPCI / RBI]
+    end
+
+    subgraph TB6["Trust Boundary: Merchant / Recipient"]
+        RAIL --> RECV[Recipient Bank Account]
+        RECV --> MERCH
+    end
+
+    style TB1 fill:#10151B,stroke:#3FD0C9,color:#DCE3E9
+    style TB2 fill:#10151B,stroke:#3FD0C9,color:#DCE3E9
+    style TB3 fill:#10151B,stroke:#F2A93B,color:#DCE3E9
+    style TB4 fill:#10151B,stroke:#F2A93B,color:#DCE3E9
+    style TB5 fill:#10151B,stroke:#E5484D,color:#DCE3E9
+    style TB6 fill:#10151B,stroke:#4DAE6B,color:#DCE3E9

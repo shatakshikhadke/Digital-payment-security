@@ -1,0 +1,41 @@
+flowchart TD
+    UPI[UPI Rail - NPCI]
+
+    Paytm --> UPI
+    PhonePe --> UPI
+    GPay --> UPI
+    BHIM --> UPI
+    AmazonPay[Amazon Pay] --> UPI
+    CRED --> UPI
+    MobiKwik --> UPI
+    POP --> UPI
+
+    Paytm --> BANK[Sponsor Banks / PSPs]
+    PhonePe --> BANK
+    GPay --> BANK
+    BHIM --> BANK
+    AmazonPay --> BANK
+    CRED --> BANK
+    MobiKwik --> BANK
+    POP --> BANK
+    UPI --> BANK
+
+    Razorpay --> BANK
+    Cashfree --> BANK
+    PayU --> BANK
+    BillDesk --> BANK
+    CCAvenue --> BANK
+    Razorpay --> Juspay
+    Cashfree --> Juspay
+    Juspay --> BANK
+
+    BANK --> MERCHANTS[Merchant Layer]
+    Razorpay --> MERCHANTS
+    Cashfree --> MERCHANTS
+    PayU --> MERCHANTS
+    BillDesk --> MERCHANTS
+    CCAvenue --> MERCHANTS
+
+    style UPI fill:#10151B,stroke:#E5484D,color:#DCE3E9,stroke-width:2px
+    style BANK fill:#10151B,stroke:#E5484D,color:#DCE3E9,stroke-width:2px
+    style Juspay fill:#10151B,stroke:#F2A93B,color:#DCE3E9
